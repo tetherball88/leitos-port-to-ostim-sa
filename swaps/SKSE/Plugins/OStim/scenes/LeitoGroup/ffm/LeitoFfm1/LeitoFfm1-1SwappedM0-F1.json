@@ -39,7 +39,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -48,7 +49,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -57,26 +59,26 @@
         {
             "type": "pattinghead",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "pattinghead",
             "actor": 0,
-            "target": 2
-        },
-        {
-            "type": "lickingpenis",
-            "actor": 1,
-            "target": 0
-        },
-        {
-            "type": "gropingtesticles",
-            "actor": 1,
-            "target": 0
+            "target": 1
         },
         {
             "type": "lickingpenis",
             "actor": 2,
+            "target": 0
+        },
+        {
+            "type": "gropingtesticles",
+            "actor": 2,
+            "target": 0
+        },
+        {
+            "type": "lickingpenis",
+            "actor": 1,
             "target": 0
         }
     ],

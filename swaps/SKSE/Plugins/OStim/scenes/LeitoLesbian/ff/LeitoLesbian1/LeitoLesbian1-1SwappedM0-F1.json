@@ -30,7 +30,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -39,7 +40,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "sitting"
+                "sitting",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -47,18 +49,18 @@
     "actions": [
         {
             "type": "hug",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "kissing",
             "actor": 0,
             "target": 1
         },
         {
-            "type": "kissing",
-            "actor": 1,
-            "target": 0
-        },
-        {
             "type": "rubbingclitoris",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

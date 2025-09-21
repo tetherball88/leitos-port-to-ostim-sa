@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "LeitoLesbianDildo1-5"
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "LeitoLesbianDildo1-5"
@@ -58,13 +60,13 @@
     "actions": [
         {
             "type": "vaginaltoying",
-            "actor": 0,
-            "target": 0
+            "actor": 1,
+            "target": 1
         },
         {
             "type": "vaginaltoying",
-            "actor": 1,
-            "target": 1
+            "actor": 0,
+            "target": 0
         }
     ],
     "tags": [

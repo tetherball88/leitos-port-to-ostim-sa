@@ -39,7 +39,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -48,7 +49,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingside"
+                "lyingside",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -56,12 +58,12 @@
     "actions": [
         {
             "type": "blowjob",
-            "actor": 1,
+            "actor": 2,
             "target": 0
         },
         {
             "type": "kissing",
-            "actor": 2,
+            "actor": 1,
             "target": 0
         }
     ],

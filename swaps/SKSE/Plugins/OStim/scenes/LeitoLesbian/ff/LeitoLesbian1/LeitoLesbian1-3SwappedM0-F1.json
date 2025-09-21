@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -45,7 +46,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -53,13 +55,13 @@
     "actions": [
         {
             "type": "tribbing",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         },
         {
             "type": "holdingleg",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

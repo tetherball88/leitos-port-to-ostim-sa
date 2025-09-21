@@ -36,7 +36,8 @@
             "feetOnGround": true,
             "tags": [
                 "kneeling",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "LeitoLesbian1-5"
@@ -49,7 +50,8 @@
             "feetOnGround": true,
             "tags": [
                 "lyingback",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "LeitoLesbian1-5"
@@ -60,8 +62,8 @@
     "actions": [
         {
             "type": "tribbing",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

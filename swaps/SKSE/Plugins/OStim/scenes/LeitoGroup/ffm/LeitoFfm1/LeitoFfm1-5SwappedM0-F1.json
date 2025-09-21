@@ -25,7 +25,8 @@
             "feetOnGround": false,
             "tags": [
                 "sitting",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -35,7 +36,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -48,28 +50,28 @@
         {
             "type": "holdingleg",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "cumonchest",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "cumonbutt",
             "actor": 0,
-            "target": 2
+            "target": 1
         },
         {
             "type": "lickingvagina",
-            "actor": 1,
-            "target": 2,
-            "performer": 2
+            "actor": 2,
+            "target": 1,
+            "performer": 1
         },
         {
             "type": "pattinghead",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 2
         }
     ],
     "tags": [

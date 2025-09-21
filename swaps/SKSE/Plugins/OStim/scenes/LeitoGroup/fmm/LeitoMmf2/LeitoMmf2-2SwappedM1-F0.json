@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -46,7 +47,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -62,18 +64,18 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         },
         {
             "type": "holdingbody",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         },
         {
             "type": "handjob",
             "actor": 2,
-            "target": 0
+            "target": 1
         }
     ],
     "tags": [

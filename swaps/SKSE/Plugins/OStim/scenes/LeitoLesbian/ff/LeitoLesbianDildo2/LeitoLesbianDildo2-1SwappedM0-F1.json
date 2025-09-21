@@ -30,7 +30,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -39,7 +40,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -47,13 +49,13 @@
     "actions": [
         {
             "type": "lickingvagina",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "grindingobject",
-            "actor": 0,
-            "target": 0
+            "actor": 1,
+            "target": 1
         }
     ],
     "tags": [

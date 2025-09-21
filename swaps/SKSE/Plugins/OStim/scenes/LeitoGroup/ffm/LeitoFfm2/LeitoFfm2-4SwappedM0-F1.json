@@ -48,7 +48,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingfront"
+                "lyingfront",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "LeitoFfm2-5"
@@ -61,7 +62,8 @@
             "feetOnGround": true,
             "tags": [
                 "sitting",
-                "ontop"
+                "ontop",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "LeitoFfm2-5"
@@ -73,21 +75,21 @@
         {
             "type": "lickingvagina",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "blowjob",
-            "actor": 1,
-            "target": 0
-        },
-        {
-            "type": "lickingtesticles",
             "actor": 2,
             "target": 0
         },
         {
+            "type": "lickingtesticles",
+            "actor": 1,
+            "target": 0
+        },
+        {
             "type": "femalemasturbation",
-            "actor": 2
+            "actor": 1
         }
     ],
     "tags": [

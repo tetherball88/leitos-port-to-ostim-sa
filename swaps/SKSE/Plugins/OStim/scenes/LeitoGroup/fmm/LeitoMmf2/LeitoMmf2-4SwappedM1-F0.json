@@ -37,7 +37,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "LeitoMmf2-5"
@@ -50,7 +51,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "LeitoMmf2-5"
@@ -74,22 +76,22 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "holdingfoot",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "holdingbody",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         },
         {
             "type": "analsex",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         }
     ],

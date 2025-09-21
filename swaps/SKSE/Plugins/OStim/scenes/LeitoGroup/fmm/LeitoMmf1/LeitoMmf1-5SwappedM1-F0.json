@@ -16,7 +16,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -27,7 +28,8 @@
             "feetOnGround": true,
             "tags": [
                 "squatting",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -44,12 +46,12 @@
     "actions": [
         {
             "type": "analsex",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "vaginalsex",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         }
     ],

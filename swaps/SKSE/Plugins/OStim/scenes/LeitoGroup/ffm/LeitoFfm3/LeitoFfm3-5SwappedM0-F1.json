@@ -26,7 +26,8 @@
             "tags": [
                 "allfours",
                 "onbottom",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -37,7 +38,8 @@
             "tags": [
                 "allfours",
                 "ontop",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -50,16 +52,16 @@
         {
             "type": "cumonbutt",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "cumonbutt",
             "actor": 0,
-            "target": 2
+            "target": 1
         },
         {
             "type": "femalemasturbation",
-            "actor": 2
+            "actor": 1
         }
     ],
     "tags": [
