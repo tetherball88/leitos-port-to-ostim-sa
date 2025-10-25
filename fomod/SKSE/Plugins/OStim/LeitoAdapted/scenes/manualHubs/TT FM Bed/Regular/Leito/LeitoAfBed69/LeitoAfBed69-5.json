@@ -1,0 +1,55 @@
+{
+    "name": "Leito Bed 69",
+    "modpack": "Leito",
+    "length": 3.066667,
+    "destination": "LeitoAfBed69-4",
+    "speeds": [
+        {
+            "animation": "LeitoAfBed69_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "allfours",
+                "facingaway",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "lickingvagina",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "blowjob",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "leito",
+        "69",
+        "sixtynine",
+        "transition"
+    ],
+    "furniture": "bed",
+    "offset": {
+        "z": -42
+    }
+}

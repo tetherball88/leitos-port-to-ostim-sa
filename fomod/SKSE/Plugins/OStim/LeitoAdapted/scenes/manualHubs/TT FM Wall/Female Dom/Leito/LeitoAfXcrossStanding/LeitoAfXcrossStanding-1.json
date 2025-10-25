@@ -1,0 +1,61 @@
+{
+    "name": "Leito XCross Standing",
+    "modpack": "Leito",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_wall_female_dom_leito",
+            "description": "Leito XCross Standing"
+        },
+        {
+            "destination": "LeitoAfXcrossStanding-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_wall_female_dom_leito",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "LeitoAfXcrossStanding_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "handjob"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "dom",
+        "femdom"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "y": -7
+    }
+}

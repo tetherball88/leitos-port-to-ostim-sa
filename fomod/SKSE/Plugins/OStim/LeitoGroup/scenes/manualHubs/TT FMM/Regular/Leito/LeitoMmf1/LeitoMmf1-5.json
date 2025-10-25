@@ -1,0 +1,73 @@
+{
+    "name": "Leito Threesome MMF 1",
+    "modpack": "Leito",
+    "length": 3.4,
+    "destination": "LeitoMmf1-4",
+    "speeds": [
+        {
+            "animation": "LeitoMmf1_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 4,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "squatting",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 2,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing",
+                "onbottom"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "allfours",
+                "climaxing",
+                "ontop"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "analsex",
+            "actor": 0,
+            "target": 2
+        },
+        {
+            "type": "vaginalsex",
+            "actor": 1,
+            "target": 2
+        },
+        {
+            "actor": 2,
+            "target": 1,
+            "type": "mounting"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "holdingbody"
+        }
+    ],
+    "tags": [
+        "leito",
+        "dp",
+        "transition",
+        "cowgirl",
+        "doggystyle"
+    ]
+}

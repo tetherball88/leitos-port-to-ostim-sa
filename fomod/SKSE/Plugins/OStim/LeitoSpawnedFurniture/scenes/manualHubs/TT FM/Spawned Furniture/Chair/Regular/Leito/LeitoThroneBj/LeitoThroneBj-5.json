@@ -1,0 +1,55 @@
+{
+    "name": "Leito Throne Blowjob",
+    "modpack": "Leito",
+    "length": 2.466666,
+    "destination": "LeitoThroneBj-4",
+    "speeds": [
+        {
+            "animation": "LeitoThroneBj_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 2,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "bendover"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "holdinghead",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "deepthroat",
+            "actor": 1,
+            "target": 0,
+            "performer": 0
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "gropingtesticles"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "leito",
+        "transition"
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "name": "Leito Cowgirl",
+    "modpack": "Leito",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "LeitoCowgirl-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "LeitoCowgirl-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_regular_cowgirl_leito",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "LeitoCowgirl_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 5,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ],
+            "autoTransitions": {
+                "climax": "LeitoCowgirl-5"
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "kneeling"
+            ],
+            "autoTransitions": {
+                "climax": "LeitoCowgirl-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "mounting"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingbody"
+        }
+    ],
+    "tags": [
+        "cowgirl"
+    ]
+}

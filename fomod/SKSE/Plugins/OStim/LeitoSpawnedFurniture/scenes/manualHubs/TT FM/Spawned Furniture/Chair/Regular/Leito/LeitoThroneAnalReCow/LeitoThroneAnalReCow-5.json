@@ -1,0 +1,51 @@
+{
+    "name": "Leito Throne Anal Reverse Cowgirl",
+    "modpack": "Leito",
+    "length": 4.066667,
+    "destination": "LeitoThroneAnalReCow-4",
+    "speeds": [
+        {
+            "animation": "LeitoThroneAnalReCow_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 7,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "facingaway",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "analsex",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "leito",
+        "transition",
+        "nelson"
+    ]
+}

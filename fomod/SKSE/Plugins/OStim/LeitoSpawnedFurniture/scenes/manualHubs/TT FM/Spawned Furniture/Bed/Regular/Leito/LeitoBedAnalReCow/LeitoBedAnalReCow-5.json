@@ -1,0 +1,55 @@
+{
+    "name": "Leito Bed Anal Reverse Cowgirl",
+    "modpack": "Leito",
+    "length": 2.466666,
+    "destination": "LeitoBedAnalReCow-4",
+    "speeds": [
+        {
+            "animation": "LeitoBedAnalReCow_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "facingaway",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "femalemasturbation",
+            "actor": 1
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingbody"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "leito",
+        "reversecowgirl",
+        "transition"
+    ]
+}

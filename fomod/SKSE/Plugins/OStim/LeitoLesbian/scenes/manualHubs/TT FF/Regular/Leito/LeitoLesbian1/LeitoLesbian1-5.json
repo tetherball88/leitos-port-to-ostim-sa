@@ -1,0 +1,44 @@
+{
+    "name": "Leito Lesbian 1",
+    "modpack": "Leito",
+    "length": 3.4,
+    "destination": "LeitoLesbian1-4",
+    "speeds": [
+        {
+            "animation": "LeitoLesbian1_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback",
+                "spreadlegs",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "spreadlegs",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "tribbing",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "leito",
+        "transition"
+    ]
+}

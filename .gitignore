@@ -3,3 +3,6 @@ Nemesis_Engine
 *.zip
 fomod/*
 !fomod/fomod
+!fomod/meshes
+!fomod/SKSE
+!fomod/Interface

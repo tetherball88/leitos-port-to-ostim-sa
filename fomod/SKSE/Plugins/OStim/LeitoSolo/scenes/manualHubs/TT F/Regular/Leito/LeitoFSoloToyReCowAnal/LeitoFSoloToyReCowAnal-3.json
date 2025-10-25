@@ -1,0 +1,48 @@
+{
+    "name": "Leito Female Toy Anal",
+    "modpack": "Leito",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "LeitoFSoloToyReCowAnal-4",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "LeitoFSoloToyReCowAnal-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_f_regular_leito",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "LeitoFSoloToyReCowAnal_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "squatting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "analtoying",
+            "actor": 0,
+            "target": 0
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "leito"
+    ]
+}

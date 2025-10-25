@@ -1,0 +1,64 @@
+{
+    "name": "Leito Kissing 2",
+    "modpack": "Leito",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_regular_nonsexual_leito",
+            "description": "Leito Kissing 2",
+            "icon": "OStim/sensual/kissing_mf"
+        },
+        {
+            "destination": "LeitoKissingFemaleStart-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_regular_nonsexual_leito",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "LeitoKissingFemaleStart_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "kissing",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "hug",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "leito",
+        "transition",
+        "romantic"
+    ]
+}

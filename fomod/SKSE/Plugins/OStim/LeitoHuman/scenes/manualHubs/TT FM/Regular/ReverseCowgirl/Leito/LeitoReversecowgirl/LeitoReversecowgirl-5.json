@@ -1,0 +1,49 @@
+{
+    "name": "Leito ReverseCowgirl",
+    "modpack": "Leito",
+    "length": 1.933334,
+    "destination": "LeitoReversecowgirl-4",
+    "speeds": [
+        {
+            "animation": "LeitoReversecowgirl_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 8,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "onbottom",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "ontop",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingbody"
+        }
+    ],
+    "tags": [
+        "reversecowgirl"
+    ]
+}

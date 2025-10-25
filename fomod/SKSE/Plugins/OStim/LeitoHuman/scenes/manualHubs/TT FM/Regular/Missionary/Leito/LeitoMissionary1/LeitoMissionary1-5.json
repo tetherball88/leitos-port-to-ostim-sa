@@ -1,0 +1,46 @@
+{
+    "name": "Leito Missionary1",
+    "modpack": "Leito",
+    "length": 2.066666,
+    "destination": "LeitoMissionary1-4",
+    "speeds": [
+        {
+            "animation": "LeitoMissionary1_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "allfours",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "hugging"
+        }
+    ],
+    "tags": [
+        "matingpress"
+    ]
+}

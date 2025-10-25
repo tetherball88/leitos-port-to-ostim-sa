@@ -1,0 +1,46 @@
+{
+    "name": "Leito XCross Doggy",
+    "modpack": "Leito",
+    "length": 2.2,
+    "destination": "LeitoXcrossDoggy-4",
+    "speeds": [
+        {
+            "animation": "LeitoXcrossDoggy_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -2,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "facingaway",
+                "bendover",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "performer": 1,
+            "type": "vaginalsex"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "doggystyle"
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "name": "Leito XCross Standing",
+    "modpack": "Leito",
+    "length": 2.2,
+    "destination": "LeitoAfXcrossStanding-4",
+    "speeds": [
+        {
+            "animation": "LeitoAfXcrossStanding_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 6,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "suspended",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "performer": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdingarm"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "dom",
+        "femdom"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "y": -7
+    }
+}
