@@ -15,6 +15,12 @@
             "priority": 0
         },
         {
+            "origin": "OStim3PLyingMMF",
+            "description": "TT FMM",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
             "destination": "OStim3PStandingMMF",
             "description": "Return",
             "icon": "OStim/symbols/return",
