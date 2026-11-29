@@ -57,7 +57,7 @@
         "reversecowgirl"
     ],
     "furniture": "bed",
-    "offset": {
+    "hkxOffset": {
         "x": -6,
         "z": -42
     }

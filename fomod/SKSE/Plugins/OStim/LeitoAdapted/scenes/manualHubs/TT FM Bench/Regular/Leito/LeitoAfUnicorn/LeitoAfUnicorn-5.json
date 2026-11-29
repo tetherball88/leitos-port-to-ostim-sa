@@ -47,7 +47,7 @@
         "transition"
     ],
     "furniture": "bench",
-    "offset": {
+    "hkxOffset": {
         "z": -95,
         "r": 90
     }

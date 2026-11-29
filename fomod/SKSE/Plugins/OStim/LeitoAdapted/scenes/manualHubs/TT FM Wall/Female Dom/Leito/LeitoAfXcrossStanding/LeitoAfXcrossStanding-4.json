@@ -62,10 +62,9 @@
             "type": "holdingarm"
         }
     ],
-    "noRandomSelection": true,
     "tags": [],
     "furniture": "wall",
-    "offset": {
+    "hkxOffset": {
         "y": -7
     }
 }

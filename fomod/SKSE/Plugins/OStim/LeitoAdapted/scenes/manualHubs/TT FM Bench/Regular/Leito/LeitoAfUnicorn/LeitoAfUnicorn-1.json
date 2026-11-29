@@ -64,7 +64,7 @@
         "leito"
     ],
     "furniture": "bench",
-    "offset": {
+    "hkxOffset": {
         "z": -90,
         "r": 90
     }

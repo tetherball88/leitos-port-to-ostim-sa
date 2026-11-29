@@ -53,7 +53,7 @@
         "transition"
     ],
     "furniture": "bed",
-    "offset": {
+    "hkxOffset": {
         "z": -42
     }
 }

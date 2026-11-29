@@ -67,7 +67,7 @@
         "romantic"
     ],
     "furniture": "bed",
-    "offset": {
+    "hkxOffset": {
         "x": -15,
         "z": -42
     }

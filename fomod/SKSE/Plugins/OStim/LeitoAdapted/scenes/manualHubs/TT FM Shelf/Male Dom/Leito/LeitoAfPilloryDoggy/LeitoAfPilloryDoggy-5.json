@@ -43,13 +43,12 @@
             "type": "pullinghair"
         }
     ],
-    "noRandomSelection": true,
     "tags": [
         "dom",
         "doggystyle"
     ],
     "furniture": "shelf",
-    "offset": {
+    "hkxOffset": {
         "y": -20
     }
 }

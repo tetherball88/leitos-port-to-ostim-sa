@@ -42,13 +42,12 @@
             "type": "holdingarm"
         }
     ],
-    "noRandomSelection": true,
     "tags": [
         "dom",
         "femdom"
     ],
     "furniture": "wall",
-    "offset": {
+    "hkxOffset": {
         "y": -7
     }
 }

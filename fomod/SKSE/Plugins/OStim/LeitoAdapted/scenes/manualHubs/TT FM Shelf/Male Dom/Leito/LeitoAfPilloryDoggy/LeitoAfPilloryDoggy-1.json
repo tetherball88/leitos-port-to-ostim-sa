@@ -57,12 +57,11 @@
             "type": "holdinghip"
         }
     ],
-    "noRandomSelection": true,
     "tags": [
         "doggystyle"
     ],
     "furniture": "shelf",
-    "offset": {
+    "hkxOffset": {
         "y": -20
     }
 }

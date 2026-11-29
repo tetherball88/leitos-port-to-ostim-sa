@@ -1,8 +1,11 @@
 
-Nemesis_Engine
+/Nemesis_Engine
 *.zip
 fomod/*
 !fomod/fomod
 !fomod/meshes
 !fomod/SKSE
 !fomod/Interface
+!fomod/Nemesis_Engine
+!fomod/anim-objects
+/fomod/Nemesis_Engine
