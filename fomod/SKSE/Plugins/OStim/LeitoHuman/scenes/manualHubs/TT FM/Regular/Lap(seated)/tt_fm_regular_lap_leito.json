@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_regular_lap",
             "description": "Leito",
-            "icon": "OStim/leito_pack",
+            "icon": "OIconForge/hubs/leito",
             "priority": 0
         },
         {

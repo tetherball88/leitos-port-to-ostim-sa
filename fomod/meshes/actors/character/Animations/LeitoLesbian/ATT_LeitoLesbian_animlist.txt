@@ -30,11 +30,11 @@ b -Tn LeitoLesbianDildo2_4_0 ..\LeitoLesbian\LeitoLesbianDildo2\LeitoLesbianDild
 b -Tn LeitoLesbianDildo2_5_0 ..\LeitoLesbian\LeitoLesbianDildo2\LeitoLesbianDildo2_5_0.hkx
 b -o LeitoLesbianDildo1_1_1 ..\LeitoLesbian\LeitoLesbianDildo1\LeitoLesbianDildo1_1_1.hkx AODoubleDildo1
 b -o LeitoLesbianDildo1_2_1 ..\LeitoLesbian\LeitoLesbianDildo1\LeitoLesbianDildo1_2_1.hkx AODoubleDildo1
-b -o LeitoLesbianDildo1_3_1 ..\LeitoLesbian\LeitoLesbianDildo1\LeitoLesbianDildo1_3_1.hkx AODoubleDildo1
-b -o LeitoLesbianDildo1_4_1 ..\LeitoLesbian\LeitoLesbianDildo1\LeitoLesbianDildo1_4_1.hkx AODoubleDildo1
-b -o LeitoLesbianDildo1_5_1 ..\LeitoLesbian\LeitoLesbianDildo1\LeitoLesbianDildo1_5_1.hkx AODoubleDildo1
+b -o LeitoLesbianDildo1_3_1 ..\LeitoLesbian\LeitoLesbianDildo1\LeitoLesbianDildo1_3_1.hkx AODoubleDildo2
+b -o LeitoLesbianDildo1_4_1 ..\LeitoLesbian\LeitoLesbianDildo1\LeitoLesbianDildo1_4_1.hkx AODoubleDildo2
+b -o LeitoLesbianDildo1_5_1 ..\LeitoLesbian\LeitoLesbianDildo1\LeitoLesbianDildo1_5_1.hkx AODoubleDildo2
 b -o LeitoLesbianDildo2_1_1 ..\LeitoLesbian\LeitoLesbianDildo2\LeitoLesbianDildo2_1_1.hkx AODoubleDildo1
 b -o LeitoLesbianDildo2_2_1 ..\LeitoLesbian\LeitoLesbianDildo2\LeitoLesbianDildo2_2_1.hkx AODoubleDildo1
-b -o LeitoLesbianDildo2_3_1 ..\LeitoLesbian\LeitoLesbianDildo2\LeitoLesbianDildo2_3_1.hkx AODoubleDildo1
-b -o LeitoLesbianDildo2_4_1 ..\LeitoLesbian\LeitoLesbianDildo2\LeitoLesbianDildo2_4_1.hkx AODoubleDildo1
-b -o LeitoLesbianDildo2_5_1 ..\LeitoLesbian\LeitoLesbianDildo2\LeitoLesbianDildo2_5_1.hkx AODoubleDildo1
+b -o LeitoLesbianDildo2_3_1 ..\LeitoLesbian\LeitoLesbianDildo2\LeitoLesbianDildo2_3_1.hkx AODoubleDildo2
+b -o LeitoLesbianDildo2_4_1 ..\LeitoLesbian\LeitoLesbianDildo2\LeitoLesbianDildo2_4_1.hkx AODoubleDildo2
+b -o LeitoLesbianDildo2_5_1 ..\LeitoLesbian\LeitoLesbianDildo2\LeitoLesbianDildo2_5_1.hkx AODoubleDildo2
