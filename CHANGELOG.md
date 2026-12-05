@@ -1,5 +1,10 @@
 # Changelog
 
+## v3.2.1
+
+### Fixed
+- **Fixed Swapped FFM Threesome Animations**: Fixed male and female actor animations being swapped in all three FFM threesome sequences (`Leito Threesome FFM 1`, `Leito Threesome FFM 2`, and `Leito Threesome FFM 3`).
+
 ## v3.2.0
 
 ### Added
