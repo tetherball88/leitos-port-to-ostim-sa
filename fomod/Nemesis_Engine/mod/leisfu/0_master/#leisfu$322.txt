@@ -1,0 +1,4 @@
+		<hkobject name="#leisfu$322" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOnoblebeddouble</hkparam>
+		</hkobject>
+

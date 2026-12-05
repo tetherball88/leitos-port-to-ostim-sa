@@ -1,0 +1,27 @@
+		<hkobject name="#leihum$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">LeitoHuman_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="226">
+				#leihum$4 #leihum$10 #leihum$13 #leihum$16 #leihum$19 #leihum$22 #leihum$25 #leihum$28 #leihum$31 #leihum$34 #leihum$37 #leihum$40 #leihum$43 #leihum$46 #leihum$49 #leihum$52 #leihum$55 #leihum$58 #leihum$61 #leihum$64 #leihum$67 #leihum$70 #leihum$73 #leihum$76 #leihum$79 #leihum$82 #leihum$85 #leihum$88 #leihum$91 #leihum$94 #leihum$97 #leihum$100 #leihum$103 #leihum$106 #leihum$109 #leihum$112 #leihum$115 #leihum$118 #leihum$121 #leihum$124 #leihum$127 #leihum$130 #leihum$133 #leihum$136 #leihum$139 #leihum$142 #leihum$145 #leihum$148 #leihum$151 #leihum$154 #leihum$157 #leihum$160 #leihum$163 #leihum$166 #leihum$169 #leihum$172 #leihum$175 #leihum$178 #leihum$181 #leihum$184 #leihum$187 #leihum$190 #leihum$193 #leihum$196 #leihum$199 #leihum$202 #leihum$205 #leihum$208 #leihum$211 #leihum$214 #leihum$217 #leihum$220 #leihum$223 #leihum$226 #leihum$229 #leihum$232 #leihum$235 #leihum$238 #leihum$241 #leihum$244 #leihum$247 #leihum$250 #leihum$253 #leihum$256 #leihum$259 #leihum$262 #leihum$265 #leihum$268 #leihum$271 #leihum$274 #leihum$277 #leihum$280 #leihum$283 #leihum$286 #leihum$289 #leihum$292 #leihum$295 #leihum$298 #leihum$301 #leihum$304 #leihum$307 #leihum$310 #leihum$313 #leihum$316 #leihum$319 #leihum$322 #leihum$325 #leihum$328 #leihum$331 #leihum$334 #leihum$337 #leihum$340 #leihum$343 #leihum$346 #leihum$349 #leihum$352 #leihum$355 #leihum$358 #leihum$361 #leihum$364 #leihum$367 #leihum$370 #leihum$373 #leihum$376 #leihum$379 #leihum$382 #leihum$385 #leihum$388 #leihum$391 #leihum$394 #leihum$397 #leihum$400 #leihum$403 #leihum$406 #leihum$409 #leihum$412 #leihum$415 #leihum$418 #leihum$421 #leihum$424 #leihum$427 #leihum$430 #leihum$433 #leihum$436 #leihum$439 #leihum$442 #leihum$445 #leihum$448 #leihum$451 #leihum$454 #leihum$457 #leihum$460 #leihum$463 #leihum$466 #leihum$469 #leihum$472 #leihum$475 #leihum$478 #leihum$481 #leihum$484 #leihum$487 #leihum$490 #leihum$493 #leihum$496 #leihum$499 #leihum$502 #leihum$505 #leihum$508 #leihum$511 #leihum$514 #leihum$517 #leihum$520 #leihum$523 #leihum$526 #leihum$529 #leihum$532 #leihum$535 #leihum$538 #leihum$541 #leihum$544 #leihum$547 #leihum$550 #leihum$553 #leihum$556 #leihum$559 #leihum$562 #leihum$565 #leihum$568 #leihum$571 #leihum$574 #leihum$577 #leihum$580 #leihum$583 #leihum$586 #leihum$589 #leihum$592 #leihum$595 #leihum$598 #leihum$601 #leihum$604 #leihum$607 #leihum$610 #leihum$613 #leihum$616 #leihum$619 #leihum$622 #leihum$625 #leihum$628 #leihum$631 #leihum$634 #leihum$637 #leihum$640 #leihum$643 #leihum$646 #leihum$649 #leihum$652 #leihum$655 #leihum$658 #leihum$661 #leihum$664 #leihum$667 #leihum$670 #leihum$673 #leihum$676 #leihum$679 #leihum$682
+			</hkparam>
+			<hkparam name="wildcardTransitions">#leihum$685</hkparam>
+		</hkobject>
+

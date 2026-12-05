@@ -1,0 +1,4 @@
+		<hkobject name="#leisfu$634" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOThrone</hkparam>
+		</hkobject>
+

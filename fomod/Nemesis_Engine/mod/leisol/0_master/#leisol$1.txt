@@ -1,0 +1,27 @@
+		<hkobject name="#leisol$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">LeitoSolo_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="22">
+				#leisol$4 #leisol$13 #leisol$19 #leisol$25 #leisol$31 #leisol$37 #leisol$43 #leisol$49 #leisol$55 #leisol$61 #leisol$67 #leisol$73 #leisol$79 #leisol$85 #leisol$91 #leisol$97 #leisol$103 #leisol$109 #leisol$115 #leisol$121 #leisol$127 #leisol$133
+			</hkparam>
+			<hkparam name="wildcardTransitions">#leisol$139</hkparam>
+		</hkobject>
+

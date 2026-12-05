@@ -6,6 +6,6 @@ fomod/*
 !fomod/meshes
 !fomod/SKSE
 !fomod/Interface
+!fomod/hub-icons
 !fomod/Nemesis_Engine
 !fomod/anim-objects
-/fomod/Nemesis_Engine

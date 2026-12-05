@@ -1,0 +1,78 @@
+{
+    "name": "Leito Bed Doggy",
+    "modpack": "Leito",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "LeitoAfBedDoggyDoubleLeft-4",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "LeitoAfBedDoggyDoubleLeft-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "LeitoAfBedDoggyDoubleRight-3",
+            "description": "Switch Bed Side",
+            "icon": "OStim/symbols/switch"
+        },
+        {
+            "destination": "tt_fm_bed_regular_leito",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "LeitoAfBedDoggy_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 1,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "bendover",
+                "facingaway"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "holdinghip",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "leito",
+        "doggystyle"
+    ],
+    "furniture": "doublebed",
+    "offset": {
+        "x": 48
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": -48,
+        "z": -42
+    }
+}

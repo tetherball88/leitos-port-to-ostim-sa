@@ -1,0 +1,4 @@
+		<hkobject name="#leisol$106" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOPotion</hkparam>
+		</hkobject>
+

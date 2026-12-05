@@ -1,0 +1,27 @@
+		<hkobject name="#leiles$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">LeitoLesbian_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="40">
+				#leiles$4 #leiles$10 #leiles$13 #leiles$16 #leiles$19 #leiles$22 #leiles$25 #leiles$28 #leiles$31 #leiles$34 #leiles$37 #leiles$40 #leiles$43 #leiles$46 #leiles$49 #leiles$52 #leiles$55 #leiles$58 #leiles$61 #leiles$64 #leiles$67 #leiles$70 #leiles$73 #leiles$76 #leiles$79 #leiles$82 #leiles$85 #leiles$88 #leiles$91 #leiles$94 #leiles$97 #leiles$103 #leiles$109 #leiles$115 #leiles$121 #leiles$127 #leiles$133 #leiles$139 #leiles$145 #leiles$151
+			</hkparam>
+			<hkparam name="wildcardTransitions">#leiles$157</hkparam>
+		</hkobject>
+

@@ -1,0 +1,15 @@
+		<hkobject name="#leisol$65" class="hkbStateMachineEventPropertyArray" signature="0xb07b4388">
+			<hkparam name="events" numelements="2">
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#leisol$64</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#leisol$64</hkparam>
+				</hkobject>
+
+			</hkparam>
+		</hkobject>
+

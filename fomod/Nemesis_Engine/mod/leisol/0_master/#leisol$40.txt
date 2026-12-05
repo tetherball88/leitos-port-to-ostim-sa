@@ -1,0 +1,4 @@
+		<hkobject name="#leisol$40" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AODildoGem</hkparam>
+		</hkobject>
+

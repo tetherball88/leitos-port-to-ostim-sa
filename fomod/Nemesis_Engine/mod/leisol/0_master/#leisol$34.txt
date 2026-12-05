@@ -1,0 +1,4 @@
+		<hkobject name="#leisol$34" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AODildoTusk</hkparam>
+		</hkobject>
+

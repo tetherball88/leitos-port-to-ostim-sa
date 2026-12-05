@@ -1,0 +1,4 @@
+		<hkobject name="#leisfu$538" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOPillory</hkparam>
+		</hkobject>
+

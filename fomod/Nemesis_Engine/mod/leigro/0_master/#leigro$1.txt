@@ -1,0 +1,27 @@
+		<hkobject name="#leigro$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">LeitoGroup_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="90">
+				#leigro$4 #leigro$10 #leigro$13 #leigro$16 #leigro$19 #leigro$22 #leigro$25 #leigro$28 #leigro$31 #leigro$34 #leigro$37 #leigro$40 #leigro$43 #leigro$46 #leigro$49 #leigro$52 #leigro$55 #leigro$58 #leigro$61 #leigro$64 #leigro$67 #leigro$70 #leigro$73 #leigro$76 #leigro$79 #leigro$82 #leigro$85 #leigro$88 #leigro$91 #leigro$94 #leigro$97 #leigro$100 #leigro$103 #leigro$106 #leigro$109 #leigro$112 #leigro$115 #leigro$118 #leigro$121 #leigro$124 #leigro$127 #leigro$130 #leigro$133 #leigro$136 #leigro$139 #leigro$142 #leigro$145 #leigro$148 #leigro$151 #leigro$154 #leigro$157 #leigro$160 #leigro$163 #leigro$166 #leigro$169 #leigro$172 #leigro$175 #leigro$178 #leigro$181 #leigro$184 #leigro$187 #leigro$190 #leigro$193 #leigro$196 #leigro$199 #leigro$202 #leigro$205 #leigro$208 #leigro$211 #leigro$214 #leigro$217 #leigro$220 #leigro$223 #leigro$226 #leigro$229 #leigro$232 #leigro$235 #leigro$238 #leigro$241 #leigro$244 #leigro$247 #leigro$250 #leigro$253 #leigro$256 #leigro$259 #leigro$262 #leigro$265 #leigro$268 #leigro$271 #leigro$274
+			</hkparam>
+			<hkparam name="wildcardTransitions">#leigro$277</hkparam>
+		</hkobject>
+

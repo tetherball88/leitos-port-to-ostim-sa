@@ -1,0 +1,13 @@
+		<hkobject name="#leisfu$331" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#leisfu$335</hkparam>
+			<hkparam name="exitNotifyEvents">#leisfu$336</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#leisfu$332</hkparam>
+			<hkparam name="name">LeitoSpawnedFurniture_Anim99</hkparam>
+			<hkparam name="stateId">99</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

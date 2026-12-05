@@ -1,0 +1,27 @@
+		<hkobject name="#leiafu$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">LeitoAdapted_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="185">
+				#leiafu$4 #leiafu$10 #leiafu$13 #leiafu$16 #leiafu$19 #leiafu$22 #leiafu$25 #leiafu$28 #leiafu$31 #leiafu$34 #leiafu$37 #leiafu$40 #leiafu$43 #leiafu$46 #leiafu$49 #leiafu$52 #leiafu$55 #leiafu$58 #leiafu$61 #leiafu$64 #leiafu$67 #leiafu$70 #leiafu$73 #leiafu$76 #leiafu$79 #leiafu$82 #leiafu$85 #leiafu$88 #leiafu$91 #leiafu$94 #leiafu$97 #leiafu$100 #leiafu$103 #leiafu$106 #leiafu$109 #leiafu$112 #leiafu$115 #leiafu$118 #leiafu$121 #leiafu$124 #leiafu$127 #leiafu$130 #leiafu$133 #leiafu$136 #leiafu$139 #leiafu$142 #leiafu$145 #leiafu$148 #leiafu$151 #leiafu$154 #leiafu$157 #leiafu$160 #leiafu$163 #leiafu$166 #leiafu$169 #leiafu$172 #leiafu$175 #leiafu$178 #leiafu$181 #leiafu$184 #leiafu$187 #leiafu$190 #leiafu$193 #leiafu$196 #leiafu$199 #leiafu$202 #leiafu$205 #leiafu$208 #leiafu$211 #leiafu$214 #leiafu$217 #leiafu$220 #leiafu$223 #leiafu$226 #leiafu$229 #leiafu$232 #leiafu$235 #leiafu$238 #leiafu$241 #leiafu$244 #leiafu$247 #leiafu$250 #leiafu$253 #leiafu$256 #leiafu$259 #leiafu$262 #leiafu$265 #leiafu$268 #leiafu$271 #leiafu$274 #leiafu$277 #leiafu$280 #leiafu$283 #leiafu$286 #leiafu$289 #leiafu$292 #leiafu$295 #leiafu$298 #leiafu$301 #leiafu$304 #leiafu$307 #leiafu$310 #leiafu$313 #leiafu$316 #leiafu$319 #leiafu$322 #leiafu$325 #leiafu$328 #leiafu$331 #leiafu$334 #leiafu$337 #leiafu$340 #leiafu$343 #leiafu$346 #leiafu$349 #leiafu$352 #leiafu$355 #leiafu$358 #leiafu$361 #leiafu$364 #leiafu$367 #leiafu$370 #leiafu$373 #leiafu$376 #leiafu$379 #leiafu$382 #leiafu$385 #leiafu$388 #leiafu$391 #leiafu$394 #leiafu$397 #leiafu$400 #leiafu$403 #leiafu$406 #leiafu$409 #leiafu$412 #leiafu$415 #leiafu$418 #leiafu$421 #leiafu$424 #leiafu$427 #leiafu$430 #leiafu$433 #leiafu$436 #leiafu$439 #leiafu$442 #leiafu$445 #leiafu$448 #leiafu$451 #leiafu$454 #leiafu$457 #leiafu$460 #leiafu$463 #leiafu$466 #leiafu$469 #leiafu$472 #leiafu$475 #leiafu$478 #leiafu$481 #leiafu$484 #leiafu$487 #leiafu$490 #leiafu$493 #leiafu$496 #leiafu$499 #leiafu$502 #leiafu$505 #leiafu$508 #leiafu$511 #leiafu$514 #leiafu$517 #leiafu$520 #leiafu$523 #leiafu$526 #leiafu$529 #leiafu$532 #leiafu$538 #leiafu$544 #leiafu$550 #leiafu$556 #leiafu$562 #leiafu$568 #leiafu$574 #leiafu$580 #leiafu$586
+			</hkparam>
+			<hkparam name="wildcardTransitions">#leiafu$592</hkparam>
+		</hkobject>
+
